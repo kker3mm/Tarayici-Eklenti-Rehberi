@@ -1,6 +1,6 @@
 # Tarayıcı Eklentisi (Browser Extension) Nasıl Yapılır?
 
-Bu rehber, Github'da paylaşabileceğin şekilde **Chrome**, **Firefox** ve **Tampermonkey** ile eklenti/userscript oluşturmayı adım adım anlatır.  
+Bu rehber, **Chrome**, **Firefox** ve **Tampermonkey** ile eklenti/userscript oluşturmayı adım adım anlatır.  
 Ayrıca diğer yöntemleri de kısaca karşılaştırır.
 
 > **Güncellik:** 2026 itibarıyla yeni eklentiler **Manifest V3** kullanmak zorundadır (özellikle Chrome). Bu rehber MV3 odaklıdır.
@@ -446,7 +446,3 @@ Github'da "Raw" butonuna basıldığında çıkan linki `@updateURL` ve `@downlo
 - [GreasyFork](https://greasyfork.org/)
 
 ---
-
-**Hazırlayan:** Bu rehber Github'da paylaşılmak üzere hazırlanmıştır.  
-İstersen belirli bir eklenti fikrine göre örnek kodları da genişletebilirim.
-# Tarayici-Eklenti-Rehberi
